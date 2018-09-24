@@ -6,6 +6,9 @@
 
 **AIM** :  To display user’s current location with a marker on the map along with coordinate details like Langitude and Longitude using Location service and Geocoder classes.
 
+For this i have generated the Google API key from below location:
+https://developers.google.com/maps/documentation/android-sdk/current-place-tutorial#api-key
+
 **Tools Used : **
 
 * Android Studio
@@ -15,28 +18,18 @@
 
 **CODE SNIPPETS:**
 
-![](https://github.com/BinduMadamanchi/ICP-4/blob/master/Documentation/Translateactivity-java.PNG?raw=true)
+![](https://github.com/BinduMadamanchi/CS5551_ICP5/blob/master/Documentation/Code1.PNG?raw=true)
 
-![](https://github.com/BinduMadamanchi/ICP-4/blob/master/Documentation/Translateactivity2-java.PNG?raw=true)
+![](https://github.com/BinduMadamanchi/CS5551_ICP5/blob/master/Documentation/Code2.PNG?raw=true)
 
-![](https://github.com/BinduMadamanchi/ICP-4/blob/master/Documentation/Translateactivity3-java.PNG?raw=true)
-
-![](https://github.com/BinduMadamanchi/ICP-4/blob/master/Documentation/content_translate-xml.PNG?raw=true)
+![](https://github.com/BinduMadamanchi/CS5551_ICP5/blob/master/Documentation/Code3.PNG?raw=true)
 
 
 **OUTPUT SCREENSHOTS:**
 
-This is the homepage where user login into the application:
+This is the Output that the user can see, where he can find his location along with latitude and longitude:
 
-![](https://github.com/BinduMadamanchi/ICP-4/blob/master/Documentation/screen%201.PNG?raw=true)
-
-![](https://github.com/BinduMadamanchi/ICP-4/blob/master/Documentation/screen%202.png?raw=true)
-
-Once user login to the application, he can select the destination language, and can specify the text that he wants to be converted:
-
-![](https://github.com/BinduMadamanchi/ICP-4/blob/master/Documentation/screen%203.PNG?raw=true)
-
-Here, in the above image,we can see that the given text gets converted from source language to destination language.
+![](https://github.com/BinduMadamanchi/CS5551_ICP5/blob/master/Documentation/Output1.PNG?raw=true)
 
 
 **YOUTUBE LINK :**
@@ -47,7 +40,7 @@ https://www.youtube.com/watch?v=BShUBuYj0K4
 
 **Conclusion : **
 
-Through this tutorial, i have learnt how to develop a basic android application using maps for displaying the current address with android studio.
+Through this tutorial, i have learnt how to develop a basic android application using maps for displaying the current address using android studio.
 
 
 **References:**
