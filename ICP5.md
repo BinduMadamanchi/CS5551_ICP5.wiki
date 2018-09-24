@@ -33,6 +33,10 @@ This is the Output that the user can see, where he can find his location along w
 
 ![](https://github.com/BinduMadamanchi/CS5551_ICP5/blob/master/Documentation/Output1.PNG?raw=true)
 
+The Output that i got when i debugged through mobile :
+
+![](https://github.com/BinduMadamanchi/CS5551_ICP5/blob/master/Documentation/mobileoutput.png?raw=true)
+
 
 **YOUTUBE LINK :**
 
