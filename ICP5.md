@@ -9,7 +9,7 @@
 For this i have generated the Google API key from below location:
 https://developers.google.com/maps/documentation/android-sdk/current-place-tutorial#api-key
 
-**Tools Used : **
+**Tools Used :**
 
 * Android Studio
 * Java
@@ -47,6 +47,6 @@ Through this tutorial, i have learnt how to develop a basic android application 
 
 * https://developers.google.com/maps/documentation/android-api/current-place-tutorial
 
-Partner Link:
+**Partner Link:**
  
 https://github.com/bhargavi1411/CS551_team9_ICP/wiki
