@@ -48,6 +48,7 @@ Through this tutorial, i have learnt how to develop a basic android application 
 **References:**
 
 * https://developers.google.com/maps/documentation/android-api/current-place-tutorial
+* https://www.youtube.com/watch?v=92f4c2vHrPg
 
 **Partner Link:**
  
