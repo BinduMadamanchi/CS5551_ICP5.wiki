@@ -38,7 +38,7 @@ https://www.youtube.com/watch?v=C3bd1BVw2Yo&list=WL&index=18&t=0s
 
 [Link](https://www.youtube.com/watch?v=C3bd1BVw2Yo&list=WL&index=18&t=0s)
 
-**Conclusion : **
+**Conclusion :**
 
 Through this tutorial, i have learnt how to develop a basic android application using maps for displaying the current address using android studio.
 
