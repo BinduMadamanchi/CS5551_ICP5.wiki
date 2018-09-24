@@ -18,6 +18,8 @@ https://developers.google.com/maps/documentation/android-sdk/current-place-tutor
 
 **CODE SNIPPETS:**
 
+I have modified the MyMapsActivity class to display user’s current location. Please find below the code snippets:
+
 ![](https://github.com/BinduMadamanchi/CS5551_ICP5/blob/master/Documentation/Code1.PNG?raw=true)
 
 ![](https://github.com/BinduMadamanchi/CS5551_ICP5/blob/master/Documentation/Code2.PNG?raw=true)
